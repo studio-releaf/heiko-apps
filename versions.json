@@ -26,6 +26,6 @@
     {"package": "com.ataseversoftware.timebank", "name": "TimeBank", "versionName": "1.0.0", "versionCode": 2001, "description": "Überstunden und Zeitkonto", "source": "drive"},
     {"package": "com.ataseversoftware.worklog", "name": "WorkLog", "versionName": "1.0.4", "versionCode": 2005, "description": "Minijob-Stundenzettel", "source": "drive"},
     {"package": "com.ataseversoftware.worktime", "name": "WorkTime", "versionName": "1.0.8", "versionCode": 2009, "description": "Arbeitszeit und Überstunden", "source": "drive"},
-    {"package": "com.ataseversoftware.yearview", "name": "YearView", "versionName": "1.0.2", "versionCode": 2003, "description": "Jahreskalender mit Feiertagen", "source": "drive"}
+    {"package": "com.ataseversoftware.yearview", "name": "YearView", "versionName": "1.0.3", "versionCode": 2004, "description": "Jahreskalender mit Feiertagen", "source": "drive"}
   ]
 }
