@@ -19,7 +19,7 @@
     {"package": "com.ataseversoftware.notiert", "name": "Notiert", "versionName": "1.0.5", "versionCode": 2006, "description": "Notizen", "source": "drive"},
     {"package": "com.ataseversoftware.pillenplan", "name": "Pillenplan", "versionName": "1.0.1", "versionCode": 2002, "description": "Medikamentenplan", "source": "drive"},
     {"package": "com.ataseversoftware.schrittbuch", "name": "Schrittbuch", "versionName": "1.0.1", "versionCode": 2002, "description": "Schritte-Tagebuch", "source": "drive"},
-    {"package": "com.ataseversoftware.sicherno", "name": "Sicherno", "versionName": "1.0.1", "versionCode": 2, "description": "Checkliste für Datensicherungen", "source": "drive"},
+    {"package": "com.ataseversoftware.sicherno", "name": "Sicherno", "versionName": "1.0.2", "versionCode": 2003, "description": "Checkliste für Datensicherungen", "source": "drive"},
     {"package": "com.ataseversoftware.sparglas", "name": "Sparglas", "versionName": "1.0.3", "versionCode": 2004, "description": "Spardose zum Geldzählen", "source": "drive"},
     {"package": "com.ataseversoftware.sperrtaste", "name": "Sperrtaste", "versionName": "1.0.0", "versionCode": 1, "description": "Bildschirm sperren", "source": "drive"},
     {"package": "com.ataseversoftware.tagwerk", "name": "Tagwerk", "versionName": "2.0.1", "versionCode": 25, "description": "Schichtplaner", "source": "play"},
