@@ -10,7 +10,7 @@
     {"package": "com.ataseversoftware.befinden", "name": "Befinden", "versionName": "1.0.1", "versionCode": 2002, "description": "Stimmungstagebuch", "source": "drive"},
     {"package": "com.ataseversoftware.belegschaft", "name": "Belegschaft", "versionName": "1.0.1", "versionCode": 2002, "description": "Mitarbeiterliste", "source": "drive"},
     {"package": "com.ataseversoftware.budget", "name": "Budget", "versionName": "1.0.0", "versionCode": 2001, "description": "Ausgabenbuch", "source": "drive"},
-    {"package": "com.ataseversoftware.daycount", "name": "DayCount", "versionName": "1.0.0", "versionCode": 2001, "description": "Countdown", "source": "drive"},
+    {"package": "com.ataseversoftware.daycount", "name": "DayCount", "versionName": "1.0.1", "versionCode": 2002, "description": "Countdown", "source": "drive"},
     {"package": "com.ataseversoftware.flaechenwerk", "name": "Flächenwerk", "versionName": "1.0.4", "versionCode": 2005, "description": "Tägliche Quadratmeter", "source": "drive"},
     {"package": "com.ataseversoftware.garveno", "name": "Garveno", "versionName": "2.0.12", "versionCode": 59, "description": "Fahrzeugkosten und Wartung", "source": "play"},
     {"package": "com.ataseversoftware.startfeld", "name": "Launcher", "versionName": "1.0.3", "versionCode": 2004, "description": "Lieblings-Apps starten", "source": "drive"},
