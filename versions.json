@@ -3,7 +3,7 @@
   "updated": "2026-12-27",
   "downloadFolder": "https://drive.google.com/drive/folders/1Q41Xu9dSRckJu4QfADznGukwmKdnXz8M?usp=sharing",
   "apps": [
-    {"package": "com.ataseversoftware.abgehakt", "name": "Abgehakt", "versionName": "1.6.3", "versionCode": 2018, "description": "Aufgaben", "source": "drive"},
+    {"package": "com.ataseversoftware.abgehakt", "name": "Abgehakt", "versionName": "1.6.4", "versionCode": 2019, "description": "Aufgaben", "source": "drive"},
     {"package": "com.ataseversoftware.agenda", "name": "Agenda", "versionName": "1.0.5", "versionCode": 2006, "description": "Terminkalender", "source": "drive"},
     {"package": "com.ataseversoftware.apphub", "name": "AppHub", "versionName": "1.0.0", "versionCode": 2001, "description": "Apps und Updates", "source": "drive"},
     {"package": "com.ataseversoftware.bauchgefuehl", "name": "Bauchgefühl", "versionName": "1.0.5", "versionCode": 2006, "description": "Verdauung und Gewicht", "source": "drive"},
